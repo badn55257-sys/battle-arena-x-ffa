@@ -1,0 +1,14 @@
+{
+  "name": "battle-arena-x-ffa-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Battle Arena X protocol v6 FFA multiplayer relay and room server",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": { "ws": "^8.18.3" }
+}
